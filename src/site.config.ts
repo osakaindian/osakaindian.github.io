@@ -20,7 +20,7 @@ export const site = {
     line: '',
   },
   // The form new members fill in. Any Google Form link works.
-  joinFormUrl: '',
+  joinFormUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdCuaZlb8dgd-da58DhV63rHkHzsHcwPMCsxwzmStHXjYaB8A/viewform',
   // ...existing settings
   contactFormKey: 'a1af640c-3eff-43ca-899e-07288f182b6a',
 };

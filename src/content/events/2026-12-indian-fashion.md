@@ -1,7 +1,7 @@
 ---
 title: Mysterious India – A Journey Through the Colors, Culture & Soul of India
 date: 2026-12-12T18:30:00+09:00
-endData: 2026-12-12
+endDate: 2026-12-12
 endTime: ""
 venue: Kyoto Concert Hall, Ensemble Hall Murata (京都コンサートホール アンサンブルホールムラタ)
 mapUrl: https://maps.google.com/?q=Kyoto+Concert+Hall+Ensemble+Hall+Murata

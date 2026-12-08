@@ -78,9 +78,9 @@ There are thousands of Japanese resources out there, and most guides dump all of
 
 **Free kana resources to start with**
 
-- [Learn ALL Hiragana/Katakana in 1 Hour](https://tofugu.com/japanese-learning-resources-database/hiragana-katakana-in-1-hour-how-to-write-and-read-japanese): two one-hour YouTube lessons, one for hiragana and one for katakana, taught by a native speaker. Each character comes with stroke order and a memory picture. This page links to the videos and explains how they work.
-- **10-Day Hiragana Challenge** and **10-Day Katakana Challenge** (JapanesePod101 on YouTube): the same lessons cut into short daily videos. Search the exact titles on YouTube. They're a good fit if an hour at a time is too much.
+- [Inku Kana Quiz](https://inkujapanese.com/tools/kana-quiz): an optional practice step after the video lessons. It gives immediate feedback on your mistakes and points out common mix-ups to avoid, so you can fix them right away. Free, no sign-up needed.
 - [Tofugu: Learn Hiragana, the Ultimate Guide](https://www.tofugu.com/japanese/learn-hiragana/): a free written guide with pronunciation, memory pictures, and a quiz. Good if you prefer reading to watching.
+- [Learn ALL Hiragana/Katakana in 1 Hour](https://tofugu.com/japanese-learning-resources-database/hiragana-katakana-in-1-hour-how-to-write-and-read-japanese): two one-hour YouTube lessons, one for hiragana and one for katakana, taught by a native speaker. Each character comes with stroke order and a memory picture. This page links to the videos and explains how they work.
 
 **Suggested order:** hiragana first, then katakana. Don't try to learn both at the same time, because some characters look alike.
 
