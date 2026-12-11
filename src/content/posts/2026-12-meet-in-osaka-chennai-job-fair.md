@@ -1,5 +1,5 @@
 ---
-title: MEET IN OSAKA: Japan Career Fair in Chennai
+title: "MEET IN OSAKA: Japan Career Fair in Chennai"
 date: 2026-12-11T09:00
 category: opportunities
 author: OIA Committee
