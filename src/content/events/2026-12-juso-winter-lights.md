@@ -6,6 +6,7 @@ endTime: "21:00"
 venue: Geo Tower Osaka Juso, former Yodogawa Ward Office site, Juso Higashi, Yodogawa-ku, Osaka
 mapUrl: https://maps.google.com/?q=Geo+Tower+Osaka+Juso
 summary: A new winter illumination event lights up the Juso area, with a special opening ceremony, live music, and a festive atmosphere. Free admission.
+cover: /events/juso-winter-lights-2026.svg
 organizer: external
 draft: false
 ---

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">JUSO WINTER LIGHTS 2026</title>
+<desc id="desc">Illustrated winter night cityscape with illuminated trees, a glowing light tunnel and Osaka skyline.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#07162f"/><stop offset="1" stop-color="#152b4d"/></linearGradient>
+  <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#253b55"/><stop offset="1" stop-color="#09172c"/></linearGradient>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff3b0"/><stop offset="1" stop-color="#e9a83e"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<circle cx="1000" cy="112" r="54" fill="#f6e8c4" opacity=".14"/>
+<g fill="#162a43" stroke="#304763" stroke-width="3">
+<path d="M0 370V245h130v125M125 370V190h115v180M245 370V270h150v100M390 370V215h120v155M500 370V250h125v120M625 370V170h170v200M795 370V230h135v140M930 370V185h160v185M1090 370V260h110v110"/>
+</g>
+<g fill="#f5c86e" opacity=".75">
+<path d="M150 215h12v18h-12zm28 0h12v18h-12zm-28 36h12v18h-12zm28 0h12v18h-12zM668 195h14v18h-14zm30 0h14v18h-14zm30 0h14v18h-14zm-60 36h14v18h-14zm30 0h14v18h-14zm30 0h14v18h-14zM970 215h12v18h-12zm28 0h12v18h-12zm28 0h12v18h-12zm-56 36h12v18h-12zm28 0h12v18h-12z"/>
+</g>
+<path d="M0 410Q300 370 600 405T1200 400V675H0Z" fill="url(#ground)"/>
+<g filter="url(#glow)" fill="none" stroke="url(#gold)" stroke-width="8" opacity=".95">
+<path d="M700 535V430a145 145 0 0 1 290 0v105"/>
+<path d="M730 535V435a115 115 0 0 1 230 0v100" stroke-width="5"/>
+<path d="M760 535V440a85 85 0 0 1 170 0v95" stroke-width="4"/>
+</g>
+<g stroke="#d9a84f" stroke-width="5" fill="none" filter="url(#glow)">
+<path d="M95 505V280m-65 80 65-100 65 100M55 435l40-60 40 60M1030 505V300m-55 75 55-90 55 90"/>
+</g>
+<g fill="#ffe5a0" filter="url(#glow)">
+<circle cx="95" cy="285" r="7"/><circle cx="31" cy="360" r="6"/><circle cx="160" cy="360" r="6"/><circle cx="55" cy="435" r="5"/><circle cx="135" cy="435" r="5"/>
+<circle cx="1030" cy="305" r="7"/><circle cx="975" cy="375" r="6"/><circle cx="1085" cy="375" r="6"/>
+</g>
+<g fill="#f8d78b" opacity=".95">
+<circle cx="260" cy="470" r="4"/><circle cx="300" cy="520" r="5"/><circle cx="380" cy="460" r="4"/><circle cx="500" cy="520" r="5"/><circle cx="590" cy="470" r="4"/><circle cx="1080" cy="510" r="5"/><circle cx="1130" cy="455" r="4"/>
+</g>
+<g fill="#091426" opacity=".9">
+<path d="M0 560h1200v115H0z"/>
+<g><circle cx="410" cy="520" r="13"/><path d="M396 535h28l10 58h-48z"/></g>
+<g><circle cx="555" cy="535" r="11"/><path d="M543 548h24l9 47h-42z"/></g>
+<g><circle cx="640" cy="530" r="12"/><path d="M628 543h24l9 50h-42z"/></g>
+<g><circle cx="1040" cy="540" r="12"/><path d="M1028 553h24l8 45h-40z"/></g>
+</g>
+<text x="58" y="88" fill="#f8e7bd" font-family="Arial,sans-serif" font-size="22" letter-spacing="6">OSAKA · YODOGAWA</text>
+<text x="58" y="145" fill="#fff7e5" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="2">JUSO WINTER LIGHTS</text>
+<text x="62" y="185" fill="#f3c66f" font-family="Arial,sans-serif" font-size="25" letter-spacing="8">2026</text>
+<text x="62" y="625" fill="#f7e6c1" font-family="Arial,sans-serif" font-size="22" letter-spacing="3">DEC 23, 2026 — JAN 12, 2027</text>
+</svg>
