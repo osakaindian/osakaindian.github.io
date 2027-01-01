@@ -1,7 +1,7 @@
 ---
 title: Toka Ebisu 2027
 date: 2027-01-09T00:00
-endDate: 2027-01-12
+endDate: 2027-01-11
 venue: Imamiya Ebisu Shrine, 1-6-10 Ebisunishi, Naniwa-ku, Osaka
 mapUrl: https://maps.google.com/?q=Imamiya+Ebisu+Shrine+Osaka
 summary: Osaka's famous three-day festival praying for business prosperity, with lucky bamboo branches, shrine festivities, and the Hoe-kago procession on January 10.
