@@ -3,14 +3,14 @@ title: OIA Community Platform is Now Live
 date: 2026-09-20T09:00
 category: announcements
 author: OIA Committee
-summary: A new space for the Indian community at Osaka University to connect, share information, and discover research and other opportunities.
+summary: A community platform for Indians in and around Osaka to connect, share practical information, and discover events and opportunities.
 cover: /posts/website_live.jpeg
 draft: false
 ---
 
-The Osaka University Indian Association (OIA) community platform is now live.
+The Osaka Indian Association (OIA) community platform is now live.
 
-OIA brings together Indian students, researchers, faculty, alumni, and friends of the Indian community at Osaka University. Through this platform, we aim to make it easier for our community to stay connected, share information, and learn from one another.
+OIA brings together Indian students, researchers, professionals, families, alumni, and friends of the Indian community in and around Osaka. Through this platform, we aim to make it easier for people across the Kansai region to stay connected, share information, and learn from one another.
 
 Alongside our events and activities, the Posts section will be used to share:
 
