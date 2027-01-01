@@ -27,6 +27,6 @@ The programme features artists invited from India and introduces three classical
 
 Advance registration is required and will be accepted on a first-come, first-served basis from **January 1, 2027**. Each application may include up to four people (the applicant and three accompanying guests). Preschool children are not admitted.
 
-The dedicated registration form is not yet available. Check the [Higashi-Osaka City event announcement](https://www.city.higashiosaka.lg.jp/0000045597.html) for the application link once it is published.
+Registration is now open. [Apply using the Consulate-General of India’s registration form](https://docs.google.com/forms/d/1ZDINl45y6KAqi9al-8maFkI73T8q8x-0aSh35op9p28/viewform). Applications are accepted on a first-come, first-served basis, with up to four people per application. Check the [Higashi-Osaka City event announcement](https://www.city.higashiosaka.lg.jp/0000045597.html) for the latest details.
 
 *Event details and registration information are based on the official Higashi-Osaka City announcement. Please check the official page before travelling for any updates.*
